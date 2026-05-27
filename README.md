@@ -25,7 +25,6 @@ TCP-Chat-Room/
 │
 ├── server.py
 ├── client.py
-├── banned.txt
 └── README.md
 ```
 
